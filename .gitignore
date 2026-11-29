@@ -1,0 +1,11 @@
+.env
+*.env
+!.env.example
+quiet.json
+guard.json
+remote.json
+watcher.log
+agent.log
+*.db
+__pycache__/
+venv/

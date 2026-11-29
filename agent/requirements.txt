@@ -1,0 +1,6 @@
+aiohttp
+psutil
+mss
+python-dotenv
+opencv-python
+pillow
